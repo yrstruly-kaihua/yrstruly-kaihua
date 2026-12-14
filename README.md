@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=JOULES+C+LOBITANA;Front-End+%26+UI+Designer" alt="Typing SVG" />
 </div>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=yrstruly-kaihua&label=VISITORS&color=0e75b6&style=flat-square" alt="Visitors" />
-</p>
-
 <p>
   Hi! I'm an IT student focused on front-end development and UI design, building clean interfaces and custom game systems.
 </p>
