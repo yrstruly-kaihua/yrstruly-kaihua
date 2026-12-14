@@ -1,35 +1,40 @@
 <div align="center">
-<img src="https://i.pinimg.com/736x/76/9e/93/769e937bed167605fad0b681a8c8d0e3.jpg" alt="Profile Image"  width="250" >
+  <h1>Welcome to my GitHub profile</h1>
+  <p>
+    <img width="16" height="16" alt="wave" src="https://github.com/user-attachments/assets/dd71c370-679e-4049-85af-3e7328ac2ee6" />
+    Hi! I'm an IT student focused on <b>front-end development and UI design</b>.<br />
+    When I'm not coding or designing, I spend a lot of time gaming.
+  </p>
 
-# Greetings, I'm [Joules]()!
-<b>welcome to my GITHUB profile.</b>  
+  <p>
+    <a href="https://discordapp.com/users/786583434893852702">
+      <img width="14" height="14" alt="Discord" src="https://github.com/user-attachments/assets/46822432-6694-4fa8-a475-3023aff6a511" />
+      <b>Discord</b>
+    </a>
+    &nbsp;&bull;&nbsp;
+    <a href="https://www.facebook.com/mellow.woof">
+      <img width="14" height="14" alt="Facebook" src="https://github.com/user-attachments/assets/1d65109d-15ff-4bd3-9c89-31ce02c798ee" />
+      <b>Facebook</b>
+    </a>
+  </p>
+</div>
 
-<img width="15" height="15" alt="image" src="https://github.com/user-attachments/assets/dd71c370-679e-4049-85af-3e7328ac2ee6" />
-  Hello, i'm an IT student who's currently interested in mosty front end specializing in designing. <br> front end... mostly. I play alot of games aswell.
-  
-<br> </br>
-  ![C#](https://img.shields.io/badge/minecraft-brightgreen?style=for-the-badge) 
-  ![C#](https://img.shields.io/badge/valorant-%23E34F26?style=for-the-badge) 
-  ![C#](https://img.shields.io/badge/league_of_legends-purple?style=for-the-badge) 
- 
+<hr />
 
-  
-  <br> listed below are the links in which you may contact me!
+<div align="center">
+  <h3>Languages &amp; Tech</h3>
+  <p>
+    <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+    <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+    <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  </p>
 
- <img width="13" height="13" alt="image" src="https://github.com/user-attachments/assets/46822432-6694-4fa8-a475-3023aff6a511" /> [discord](https://discordapp.com/users/786583434893852702) | <img width="13" height="13" alt="image" src="https://github.com/user-attachments/assets/1d65109d-15ff-4bd3-9c89-31ce02c798ee" />
- [facebook](https://www.facebook.com/mellow.woof)
-
----
-Here's a list of languages that i think i'm ok at :D
-
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-
----
-
-![](https://github-readme-stats.vercel.app/api?username=MarcKyle&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-
+  <h3>Games I Play</h3>
+  <p>
+    <img src="https://img.shields.io/badge/Minecraft-brightgreen?style=for-the-badge" alt="Minecraft" />
+    <img src="https://img.shields.io/badge/Valorant-%23E34F26?style=for-the-badge" alt="Valorant" />
+    <img src="https://img.shields.io/badge/League_of_Legends-purple?style=for-the-badge" alt="League of Legends" />
+  </p>
 </div>
