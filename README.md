@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Welcome to my GitHub profile</h1>
+  <h1>JOULES C LOBITANA</h1>
   <p>
     <img width="16" height="16" alt="wave" src="https://github.com/user-attachments/assets/dd71c370-679e-4049-85af-3e7328ac2ee6" />
     Hi! I'm an IT student focused on <b>front-end development and UI design</b>.<br />
