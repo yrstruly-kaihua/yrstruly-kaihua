@@ -3,13 +3,13 @@
 </div>
 
 <p>
-  Hi! I'm an IT student focused on front-end development and UI design, building clean interfaces and custom game systems.
+  Hi! I'm an IT student focused on front-end development and UI design. I like to building clean interfaces and designs that are pleasing to the eye.
 </p>
 
 <ul>
   <li>🎓 I'm currently pursuing my degree in <b>Information Technology</b>.</li>
   <li>✨ I focus mostly on <b>Front-End Development</b> and <b>User Interface Design</b>.</li>
-  <li>⚡ Fun fact: When I'm not coding or designing, I spend a lot of time gaming.</li>
+  <li>⚡ Fun fact: When I'm not coding or designing, I spend a lot of time gaming.. i mean alot.</li>
 </ul>
 
 <br />
